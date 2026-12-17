@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Sarana - SARPRAS Asset Management</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232563EB'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- ==================== SIDEBAR ==================== -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+            <polyline points="2 17 12 22 22 17"/>
+            <polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </div>
+        <div class="brand-info">
+          <span class="brand-title">SARPRAS</span>
+          <span class="brand-subtitle">Asset Management</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <!-- DASHBOARD -->
+        <div class="nav-section-title">Dashboard</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="dashboard.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"/>
+                <rect x="14" y="3" width="7" height="7"/>
+                <rect x="14" y="14" width="7" height="7"/>
+                <rect x="3" y="14" width="7" height="7"/>
+              </svg>
+              <span>Dashboard</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- DATA MASTER -->
+        <div class="nav-section-title">Data Master</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="data-master.html?tab=sarana" class="nav-link" data-master-nav="sarana">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                <line x1="12" y1="22.08" x2="12" y2="12"/>
+              </svg>
+              <span>Data Sarana</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="data-master.html?tab=prasarana" class="nav-link" data-master-nav="prasarana">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+                <line x1="9" y1="22" x2="9" y2="22.01"/>
+                <line x1="15" y1="22" x2="15" y2="22.01"/>
+                <line x1="9" y1="6" x2="9.01" y2="6"/>
+                <line x1="15" y1="6" x2="15.01" y2="6"/>
+              </svg>
+              <span>Data Prasarana</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="data-master.html?tab=kategori" class="nav-link" data-master-nav="kategori">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                <line x1="7" y1="7" x2="7.01" y2="7"/>
+              </svg>
+              <span>Data Kategori</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="data-master.html?tab=lokasi" class="nav-link" data-master-nav="lokasi">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Data Lokasi</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- INVENTARIS -->
+        <div class="nav-section-title">Inventaris</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="data-master.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>
+                <path d="m3.3 7 8.7 5 8.7-5"/>
+                <path d="M12 22V12"/>
+              </svg>
+              <span>Data Inventaris</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="dashboard.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+              <span>Kondisi Aset</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="laporan.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 14 14"/>
+              </svg>
+              <span>Riwayat Inventaris</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- PENGAJUAN -->
+        <div class="nav-section-title">Pengajuan</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="form.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="12" y1="18" x2="12" y2="12"/>
+                <line x1="9" y1="15" x2="15" y2="15"/>
+              </svg>
+              <span>Pengajuan Sarana</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="dashboard.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+              <span>Status Pengajuan</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- PELAPORAN -->
+        <div class="nav-section-title">Pelaporan</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="laporan.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+                <line x1="6" y1="20" x2="6" y2="14"/>
+              </svg>
+              <span>Laporan</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Sidebar Storage & Logout Widget -->
+      <div class="sidebar-footer">
+        <div class="storage-card">
+          <div class="storage-header">
+            <span>Storage System</span>
+            <span class="storage-percent">68%</span>
+          </div>
+          <div class="storage-bar-bg">
+            <div class="storage-bar-fill"></div>
+          </div>
+          <div class="storage-desc">6.8 GB dari 10 GB terpakai</div>
+        </div>
+
+        <a href="../index.html" class="btn-logout">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+            <polyline points="16 17 21 12 16 7"/>
+            <line x1="21" y1="12" x2="9" y2="12"/>
+          </svg>
+          <span>Keluar Sistem</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ==================== MAIN CONTENT WRAPPER ==================== -->
+    <div class="main-wrapper">
+      <!-- HEADER NAVBAR -->
+      <header class="top-header">
+        <div class="header-left">
+          <button class="btn-toggle-sidebar" aria-label="Toggle Sidebar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+
+          <!-- Search Input -->
+          <div class="header-search">
+            <div class="search-input-wrap" role="button" tabindex="0">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input type="text" placeholder="Cari aset, lokasi, atau pengguna..." readonly>
+              <span class="search-shortcut">⌘K</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <!-- Light / Dark Mode Toggle Switch -->
+          <div class="theme-switcher">
+            <button class="theme-btn active" data-theme-toggle="light" title="Mode Terang">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="5"/>
+                <line x1="12" y1="1" x2="12" y2="3"/>
+                <line x1="12" y1="21" x2="12" y2="23"/>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                <line x1="1" y1="12" x2="3" y2="12"/>
+                <line x1="21" y1="12" x2="23" y2="12"/>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+              </svg>
+              <span>Light</span>
+            </button>
+            <button class="theme-btn" data-theme-toggle="dark" title="Mode Gelap">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+              <span>Dark</span>
+            </button>
+          </div>
+
+          <!-- Dynamic Today Date -->
+          <div class="date-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            <span id="headerCurrentDate">Hari ini: 22 November 2024</span>
+          </div>
+
+          <!-- Notification Bell -->
+          <button class="btn-notif" aria-label="Notifikasi" onclick="showToast('Formulir dilengkapi dengan validasi real-time', 'info')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+            </svg>
+            <span class="notif-badge"></span>
+          </button>
+
+          <!-- User Profile Chip -->
+          <div class="user-profile-chip">
+            <div class="profile-avatar">AS</div>
+            <div class="profile-text">
+              <span class="profile-name">Admin Sarpras</span>
+              <span class="profile-role">Administrator</span>
+            </div>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <!-- CONTENT AREA -->
+      <main class="content-area">
+        <!-- Breadcrumb & Top Bar -->
+        <div class="page-top-bar">
+          <div>
+            <div class="breadcrumb-nav">
+              <a href="dashboard.html">SARPRAS</a>
+              <span>/</span>
+              <a href="data-master.html">DATA MASTER</a>
+              <span>/</span>
+              <span id="breadcrumbCurrentAction">TAMBAH SARANA</span>
+            </div>
+            <h1 class="page-title" id="formPageTitle">Tambah Sarana Baru</h1>
+            <p class="page-subtitle" id="formPageSubtitle">Lengkapi formulir di bawah ini untuk menambahkan aset sarana ke dalam sistem.</p>
+          </div>
+          <div class="page-actions">
+            <a href="data-master.html" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="19" y1="12" x2="5" y2="12"/>
+                <polyline points="12 19 5 12 12 5"/>
+              </svg>
+              <span>Kembali ke Tabel</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- FORM CARD -->
+        <div class="form-card">
+          <form id="saranaForm" novalidate>
+            <div class="form-grid">
+              <!-- Kode Sarana -->
+              <div class="form-group">
+                <label for="inputKode" class="form-label">
+                  <span>Kode Sarana / Barcode</span>
+                  <span class="label-required">*</span>
+                </label>
+                <input type="text" id="inputKode" class="form-input" placeholder="Misal: SRN-009" required>
+                <span class="form-helper">Kode unik pengenal aset terdaftar.</span>
+                <span class="form-error">Kode sarana wajib diisi dan harus unik.</span>
+              </div>
+
+              <!-- Nama Sarana -->
+              <div class="form-group">
+                <label for="inputNama" class="form-label">
+                  <span>Nama Sarana / Barang</span>
+                  <span class="label-required">*</span>
+                </label>
+                <input type="text" id="inputNama" class="form-input" placeholder="Misal: Laptop ThinkPad E14" required minlength="3">
+                <span class="form-helper">Nama lengkap aset beserta merek atau tipe.</span>
+                <span class="form-error">Nama sarana wajib diisi (minimal 3 karakter).</span>
+              </div>
+
+              <!-- Kategori -->
+              <div class="form-group">
+                <label for="inputKategori" class="form-label">
+                  <span>Kategori Aset</span>
+                  <span class="label-required">*</span>
+                </label>
+                <select id="inputKategori" class="form-select" required>
+                  <option value="">-- Pilih Kategori --</option>
+                  <option value="Elektronik">Elektronik & Multimedia</option>
+                  <option value="Furnitur">Furnitur & Ergonomi</option>
+                  <option value="Fasilitas Laboratorium">Fasilitas Laboratorium</option>
+                  <option value="Infrastruktur IT">Infrastruktur Jaringan & Server</option>
+                  <option value="Kendaraan Operasional">Kendaraan Operasional Dinas</option>
+                </select>
+                <span class="form-error">Silakan pilih kategori aset.</span>
+              </div>
+
+              <!-- Lokasi Penempatan -->
+              <div class="form-group">
+                <label for="inputLokasi" class="form-label">
+                  <span>Lokasi / Ruangan</span>
+                  <span class="label-required">*</span>
+                </label>
+                <select id="inputLokasi" class="form-select" required>
+                  <option value="">-- Pilih Lokasi Penempatan --</option>
+                  <option value="Lab Komputer">Lab Komputer Terpadu</option>
+                  <option value="Ruang Rapat">Ruang Rapat Utama</option>
+                  <option value="Ruang Tata Usaha">Ruang Tata Usaha (TU)</option>
+                  <option value="Kelas XI-A">Gedung Teori - Kelas XI-A</option>
+                  <option value="Ruang Administrasi">Ruang Administrasi & Keuangan</option>
+                  <option value="Lab Biologi">Laboratorium Biologi</option>
+                  <option value="Ruang Server">Ruang Server Gedung Pusat</option>
+                  <option value="Aula Utama">Aula Serbaguna</option>
+                </select>
+                <span class="form-error">Lokasi penempatan wajib ditentukan.</span>
+              </div>
+
+              <!-- Jumlah Unit -->
+              <div class="form-group">
+                <label for="inputJumlah" class="form-label">
+                  <span>Jumlah Unit</span>
+                  <span class="label-required">*</span>
+                </label>
+                <div style="display: flex; gap: 8px;">
+                  <button type="button" class="btn btn-secondary" id="btnMinusQty" style="width: 42px; font-weight: 800; font-size: 1.1rem;">-</button>
+                  <input type="number" id="inputJumlah" class="form-input" value="1" min="1" max="1000" style="text-align: center; font-weight: 700;" required>
+                  <button type="button" class="btn btn-secondary" id="btnPlusQty" style="width: 42px; font-weight: 800; font-size: 1.1rem;">+</button>
+                </div>
+                <span class="form-error">Jumlah unit minimal 1 unit.</span>
+              </div>
+
+              <!-- Kondisi Aset -->
+              <div class="form-group">
+                <label for="inputKondisi" class="form-label">
+                  <span>Kondisi Awal</span>
+                  <span class="label-required">*</span>
+                </label>
+                <select id="inputKondisi" class="form-select" required>
+                  <option value="Baik" selected>Baik (100% Siap Digunakan)</option>
+                  <option value="Rusak Ringan">Rusak Ringan (Perlu Perawatan)</option>
+                  <option value="Rusak Berat">Rusak Berat (Tidak Berfungsi)</option>
+                </select>
+                <span class="form-error">Kondisi aset harus dipilih.</span>
+              </div>
+
+              <!-- Estimasi Nilai Perolehan -->
+              <div class="form-group">
+                <label for="inputHarga" class="form-label">
+                  <span>Estimasi Nilai Unit (Rp)</span>
+                </label>
+                <input type="number" id="inputHarga" class="form-input" placeholder="Contoh: 14500000" min="0">
+                <span class="form-helper">Biaya perolehan atau taksiran harga saat ini.</span>
+              </div>
+
+              <!-- Sumber Dana & Tanggal -->
+              <div class="form-group">
+                <label for="inputSumberDana" class="form-label">
+                  <span>Sumber Pengadaan</span>
+                </label>
+                <select id="inputSumberDana" class="form-select">
+                  <option value="BOS 2024">Bantuan Operasional Sekolah (BOS)</option>
+                  <option value="Yayasan">Anggaran Yayasan</option>
+                  <option value="APBD">APBD / Pemerintah Daerah</option>
+                  <option value="Hibah Dikti">Hibah Pemerintah / Mitra</option>
+                </select>
+              </div>
+
+              <!-- Tanggal Perolehan -->
+              <div class="form-group">
+                <label for="inputTanggal" class="form-label">
+                  <span>Tanggal Perolehan</span>
+                  <span class="label-required">*</span>
+                </label>
+                <input type="date" id="inputTanggal" class="form-input" required>
+                <span class="form-error">Tanggal perolehan harus diisi.</span>
+              </div>
+
+              <!-- Unggah Foto Dropzone Mockup -->
+              <div class="form-group">
+                <label class="form-label">
+                  <span>Foto Fisik / Dokumen Aset</span>
+                </label>
+                <div class="file-dropzone" id="dropzoneArea" onclick="document.getElementById('fileUploadMock').click()">
+                  <input type="file" id="fileUploadMock" accept="image/*" style="display: none;">
+                  <svg class="dropzone-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                    <circle cx="8.5" cy="8.5" r="1.5"/>
+                    <polyline points="21 15 16 10 5 21"/>
+                  </svg>
+                  <div style="font-weight: 600; font-size: 0.85rem;" id="dropzoneText">Klik atau seret foto aset ke sini</div>
+                  <span style="font-size: 0.74rem; color: var(--text-muted);">Mendukung format JPG, PNG hingga 5MB</span>
+                </div>
+              </div>
+
+              <!-- Spesifikasi Teknis / Keterangan -->
+              <div class="form-group full-width">
+                <label for="inputSpesifikasi" class="form-label">
+                  <span>Spesifikasi Teknis & Keterangan Tambahan</span>
+                </label>
+                <textarea id="inputSpesifikasi" class="form-textarea" rows="4" placeholder="Tuliskan spesifikasi detail prosesor, ram, material rangka, daya listrik, atau nomor seri pabrikan..."></textarea>
+                <span class="form-helper">Deskripsi membantu audit fisik dan inventarisasi berkala.</span>
+              </div>
+            </div>
+
+            <!-- Form Actions -->
+            <div class="form-actions-bar">
+              <a href="data-master.html" class="btn btn-secondary">Batal</a>
+              <button type="submit" class="btn btn-primary" id="btnSubmitForm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/>
+                  <polyline points="17 21 17 13 7 13 7 21"/>
+                  <polyline points="7 3 7 8 15 8"/>
+                </svg>
+                <span id="btnSubmitText">Simpan Data Sarana</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <!-- APP FOOTER -->
+      <footer class="app-footer">
+        <div>
+          <strong>SARPRAS Asset Management</strong> — Sistem Informasi Manajemen Sarana dan Prasarana
+        </div>
+        <div>
+          © 2026 Terintegrasi • Dikembangkan untuk Praktikum Pemrograman Web
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- SPOTLIGHT SEARCH MODAL (Ctrl+K) -->
+  <dialog id="searchModal" class="custom-modal">
+    <div class="spotlight-search-box">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <input type="text" id="spotlightInput" placeholder="Ketik nama aset, kode, atau lokasi untuk mencari...">
+      <button class="modal-close-btn" aria-label="Tutup">✕</button>
+    </div>
+    <div id="spotlightResults" class="spotlight-results"></div>
+  </dialog>
+
+  <script src="../assets/js/app.js"></script>
+  <script>
+    // --- Interactive Form Logic (Create & Update Modes, Live Validation) ---
+    let editMode = false;
+    let editTargetId = null;
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(window.location.search);
+      const idParam = params.get("id");
+
+      // Set default date to today
+      const todayISO = new Date().toISOString().split("T")[0];
+      document.getElementById("inputTanggal").value = todayISO;
+
+      if (idParam) {
+        const item = getSaranaById(idParam);
+        if (item) {
+          editMode = true;
+          editTargetId = item.id;
+
+          // Update UI titles
+          document.getElementById("formPageTitle").textContent = `Edit Sarana (${item.kode})`;
+          document.getElementById("formPageSubtitle").textContent = "Perbarui detail spesifikasi, lokasi, atau kondisi sarana.";
+          document.getElementById("breadcrumbCurrentAction").textContent = "EDIT SARANA";
+          document.getElementById("btnSubmitText").textContent = "Simpan Perubahan";
+
+          // Populate fields
+          document.getElementById("inputKode").value = item.kode;
+          document.getElementById("inputKode").readOnly = true;
+          document.getElementById("inputNama").value = item.nama;
+          document.getElementById("inputKategori").value = item.kategori;
+          document.getElementById("inputLokasi").value = item.lokasi;
+          document.getElementById("inputJumlah").value = item.jumlah;
+          document.getElementById("inputKondisi").value = item.kondisi;
+          if (item.harga) document.getElementById("inputHarga").value = item.harga;
+          if (item.sumberDana) document.getElementById("inputSumberDana").value = item.sumberDana;
+          if (item.tanggal) document.getElementById("inputTanggal").value = item.tanggal;
+          if (item.spesifikasi) document.getElementById("inputSpesifikasi").value = item.spesifikasi;
+        }
+      } else {
+        // Auto-suggest next Kode
+        const list = getAllSarana();
+        const nextNum = list.length + 1;
+        document.getElementById("inputKode").value = `SRN-00${nextNum}`;
+      }
+
+      // Quantity Stepper buttons
+      document.getElementById("btnMinusQty").addEventListener("click", () => {
+        const input = document.getElementById("inputJumlah");
+        let val = parseInt(input.value) || 1;
+        if (val > 1) input.value = val - 1;
+      });
+
+      document.getElementById("btnPlusQty").addEventListener("click", () => {
+        const input = document.getElementById("inputJumlah");
+        let val = parseInt(input.value) || 1;
+        input.value = val + 1;
+      });
+
+      // Photo upload preview mockup
+      const fileInput = document.getElementById("fileUploadMock");
+      fileInput.addEventListener("change", (e) => {
+        if (e.target.files && e.target.files[0]) {
+          const file = e.target.files[0];
+          document.getElementById("dropzoneText").innerHTML = `
+            <span style="color: var(--status-good-text); font-weight: 700;">✓ Berkas terpilih: ${file.name}</span>
+          `;
+          showToast(`Foto aset ${file.name} berhasil diunggah`, "info");
+        }
+      });
+
+      // Live validation on blur
+      const requiredInputs = ["inputKode", "inputNama", "inputKategori", "inputLokasi", "inputJumlah", "inputTanggal"];
+      requiredInputs.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener("blur", () => validateField(el));
+          el.addEventListener("input", () => {
+            if (el.classList.contains("is-invalid")) validateField(el);
+          });
+        }
+      });
+
+      // Form Submit
+      const form = document.getElementById("saranaForm");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        let isValid = true;
+        requiredInputs.forEach(id => {
+          const el = document.getElementById(id);
+          if (!validateField(el)) isValid = false;
+        });
+
+        if (!isValid) {
+          showToast("Mohon periksa kolom yang ditandai merah", "error");
+          return;
+        }
+
+        const kode = document.getElementById("inputKode").value.trim();
+        const nama = document.getElementById("inputNama").value.trim();
+        const kategori = document.getElementById("inputKategori").value;
+        const lokasi = document.getElementById("inputLokasi").value;
+        const jumlah = parseInt(document.getElementById("inputJumlah").value) || 1;
+        const kondisi = document.getElementById("inputKondisi").value;
+        const harga = parseFloat(document.getElementById("inputHarga").value) || 0;
+        const sumberDana = document.getElementById("inputSumberDana").value;
+        const tanggal = document.getElementById("inputTanggal").value;
+        const spesifikasi = document.getElementById("inputSpesifikasi").value.trim();
+
+        // Submit animation
+        const btn = document.getElementById("btnSubmitForm");
+        btn.disabled = true;
+        btn.style.opacity = "0.7";
+        btn.innerHTML = `<span style="display: inline-block; animation: spin 1s infinite linear;">↻</span> Menyimpan...`;
+
+        setTimeout(() => {
+          if (editMode) {
+            updateSarana(editTargetId, {
+              nama,
+              kategori,
+              lokasi,
+              jumlah,
+              kondisi,
+              harga,
+              sumberDana,
+              tanggal,
+              spesifikasi
+            });
+            showToast(`Data sarana "${nama}" berhasil diperbarui!`, "success");
+          } else {
+            addSarana({
+              id: kode,
+              kode,
+              nama,
+              kategori,
+              lokasi,
+              jumlah,
+              kondisi,
+              harga,
+              sumberDana,
+              tanggal,
+              spesifikasi
+            });
+            showToast(`Sarana baru "${nama}" berhasil ditambahkan ke inventaris!`, "success");
+          }
+
+          // Redirect to data-master.html
+          setTimeout(() => {
+            window.location.href = "data-master.html";
+          }, 900);
+        }, 500);
+      });
+    });
+
+    function validateField(el) {
+      if (!el) return true;
+      let valid = true;
+      if (el.hasAttribute("required") && !el.value.trim()) {
+        valid = false;
+      }
+      if (el.id === "inputNama" && el.value.trim().length < 3) {
+        valid = false;
+      }
+      if (el.id === "inputJumlah" && (parseInt(el.value) < 1 || isNaN(parseInt(el.value)))) {
+        valid = false;
+      }
+
+      if (!valid) {
+        el.classList.add("is-invalid");
+      } else {
+        el.classList.remove("is-invalid");
+      }
+      return valid;
+    }
+  </script>
+</body>
+</html>

@@ -1,164 +1,130 @@
-# PERANCANGAN SISTEM MANAJEMEN SARANA DAN PRASARANA
-## 1. Hirarki Menu
+# PERANCANGAN.md — Sistem SARPRAS (Sistem Sarana Prasarana)
 
-### Sidebar
+Dokumen ini berisi perencanaan tekstual dan visual untuk aplikasi manajemen sarana &
+prasarana **SARPRAS**, sesuai kebutuhan Milestone 1 (Perencanaan Menu & UI Wireframing).
 
-- Dashboard
-- Master Data
-  - Data Aset
-  - Kategori Aset
-  - Lokasi
-- Transaksi
-  - Peminjaman Aset
-  - Pengembalian Aset
-- Pemeliharaan
-  - Data Pemeliharaan
-- Laporan
-  - Laporan Aset
-  - Laporan Peminjaman
-  - Laporan Pemeliharaan
-- Pengaturan
+---
+
+## 1. Hirarki Menu (Sidebar/Navbar)
+
+Struktur menu diturunkan dari rancangan dashboard admin:
+
+- **Dashboard**
+- **Data Master**
+  - Data Sarana
+  - Data Prasarana
+  - Data Kategori
+  - Data Lokasi
+- **Inventaris**
+  - Data Inventaris
+  - Kondisi Barang
+  - Riwayat Inventaris
+- **Pengajuan**
+  - Pengajuan Sarana
+  - Status Pengajuan
+- **Pelaporan**
+  - Laporan
+- **Pengaturan**
+  - Data Pengguna
   - Profil
 
-## 2. ER-D Sederhana
-# PERANCANGAN SISTEM MANAJEMEN SARANA DAN PRASARANA
+---
 
-## 1. Hirarki Menu
+## 2. Konsep ER-D (Mermaid)
 
-### Sidebar
-
-- Dashboard
-- Master Data
-  - Data Aset
-  - Kategori Aset
-  - Lokasi
-- Transaksi
-  - Peminjaman Aset
-  - Pengembalian Aset
-- Pemeliharaan
-  - Data Pemeliharaan
-- Laporan
-  - Laporan Aset
-  - Laporan Peminjaman
-  - Laporan Pemeliharaan
-- Pengaturan
-  - Profil
-
-## 2. ER-D Sederhana
 ```mermaid
 erDiagram
-
-    USER ||--o{ PEMINJAMAN : melakukan
-    PEMINJAMAN ||--o{ DETAIL_PEMINJAMAN : memiliki
-    ASET ||--o{ DETAIL_PEMINJAMAN : dipinjam
-    KATEGORI ||--o{ ASET : memiliki
-    LOKASI ||--o{ ASET : menempatkan
-    ASET ||--o{ PEMELIHARAAN : memiliki
-
-    USER {
-        int id_user PK
-        string nama
-        string email
-        string role
-    }
+    KATEGORI ||--o{ SARANA : mengelompokkan
+    KATEGORI ||--o{ PRASARANA : mengelompokkan
+    LOKASI ||--o{ SARANA : menempatkan
+    LOKASI ||--o{ PRASARANA : menempatkan
+    SARANA ||--o{ INVENTARIS : "tercatat sebagai"
+    PRASARANA ||--o{ INVENTARIS : "tercatat sebagai"
+    INVENTARIS ||--o{ KONDISI_BARANG : "memiliki riwayat kondisi"
+    INVENTARIS ||--o{ RIWAYAT_INVENTARIS : "memiliki riwayat mutasi"
+    PENGGUNA ||--o{ PENGAJUAN : mengajukan
+    PENGAJUAN }o--|| SARANA : mereferensikan
+    PENGAJUAN ||--|| STATUS_PENGAJUAN : "memiliki status"
 
     KATEGORI {
         int id_kategori PK
         string nama_kategori
-        string deskripsi
+        string jenis
     }
-
     LOKASI {
         int id_lokasi PK
         string nama_lokasi
-        string keterangan
+        string gedung
     }
-
-    ASET {
-        int id_aset PK
-        string kode_aset
-        string nama_aset
+    SARANA {
+        int id_sarana PK
         int id_kategori FK
         int id_lokasi FK
-        string kondisi
+        string nama_sarana
+        string kode_barcode
+        int jumlah
+    }
+    PRASARANA {
+        int id_prasarana PK
+        int id_kategori FK
+        int id_lokasi FK
+        string nama_prasarana
+        string kapasitas
+    }
+    INVENTARIS {
+        int id_inventaris PK
+        int id_sarana FK
+        int id_prasarana FK
+        string kode_aset
         date tanggal_perolehan
     }
-
-    PEMINJAMAN {
-        int id_peminjaman PK
-        int id_user FK
-        date tanggal_pinjam
-        date tanggal_kembali
-        string status
+    KONDISI_BARANG {
+        int id_kondisi PK
+        int id_inventaris FK
+        string status_kondisi
+        date tanggal_pemeriksaan
     }
-
-    DETAIL_PEMINJAMAN {
-        int id_detail PK
-        int id_peminjaman FK
-        int id_aset FK
-    }
-
-    PEMELIHARAAN {
-        int id_pemeliharaan PK
-        int id_aset FK
+    RIWAYAT_INVENTARIS {
+        int id_riwayat PK
+        int id_inventaris FK
+        string aktivitas
         date tanggal
-        string jenis_pemeliharaan
+    }
+    PENGGUNA {
+        int id_pengguna PK
+        string nama
+        string role
+    }
+    PENGAJUAN {
+        int id_pengajuan PK
+        int id_pengguna FK
+        int id_sarana FK
         string keterangan
-        decimal biaya
+        date tanggal_pengajuan
+    }
+    STATUS_PENGAJUAN {
+        int id_status PK
+        int id_pengajuan FK
         string status
+        date tanggal_update
     }
 ```
-### Penjelasan ER-D
 
-ER-D pada sistem ini menggambarkan hubungan antara pengguna,
-aset, kategori, lokasi, peminjaman, dan pemeliharaan.
+---
 
-- User dapat melakukan peminjaman aset.
-- Satu peminjaman dapat memiliki beberapa detail peminjaman.
-- Aset dapat digunakan dalam transaksi peminjaman.
-- Satu kategori dapat memiliki banyak aset.
-- Satu lokasi dapat menempatkan banyak aset.
-- Satu aset dapat memiliki beberapa riwayat pemeliharaan.
+## 3. Tautan Rancangan UI
 
-## 3. UI Design
+- **Figma** (Design System & High-Fidelity Dashboard): `[https://www.figma.com/make/4mMAuVL5IDC81mUXZ1Her9/High-Fidelity-Asset-Management-App?t=sDibYHoSDDXAVyaO-1]`
+- **Stitch** (Wireframe / Low-Fidelity): `[https://stitch.withgoogle.com/projects/12987567520259795393]`
 
-### 3.1 Rancangan Dashboard Menggunakan Stitch
 
-Rancangan awal antarmuka Sistem Manajemen Sarana dan Prasarana
-dibuat menggunakan Google Stitch dengan pendekatan desain
-Neumorphism.
+---
 
-![Dashboard Asset Management](stithc-dashboard.jpeg)
-## 4. Figma Design
+## 4. Screenshot Hasil Rancangan
 
-### 4.1 Design System
+### Dashboard — Stitch (Light Mode)
+![Dashboard Stitch](./images/dashboard-stitch.jpeg)
 
-Design System dibuat menggunakan Figma yang mencakup:
-- Color Palette
-- Typography
-- Button
-- Form Input
-- Card
-- Table
-- Badge
-
-### 4.2 High-Fidelity UI Design
-
-Perancangan antarmuka high-fidelity dibuat untuk halaman:
-- Dashboard
-- Data Master
-
-### 4.3 Link Project Figma
-
-[Klik di sini untuk melihat Project Figma](https://www.figma.com/design/nkjPfFopdBChNeGkPHNtUi/Sistem-Informasi-Sarana-dan-Prasarana?t=4Pu0bEvEdgoRhsxz-1)
-## 5. Screenshot Hasil Figma
-
-### 5.1 Dashboard
-
-![Figma Dashboard](ssfigma-dashboard.jpeg)
-
-### 5.2 Data Master
-
-![Figma Data Master](ssfigma-datamaster.jpeg)
-
+### Dashboard — Figma (Dark Mode)
+![Dashboard Figma Dark Mode](./figma dashboard dark mode.jpeg)
 

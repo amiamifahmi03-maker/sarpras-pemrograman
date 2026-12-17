@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Sarana - SARPRAS Asset Management</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232563EB'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- ==================== SIDEBAR ==================== -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+            <polyline points="2 17 12 22 22 17"/>
+            <polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </div>
+        <div class="brand-info">
+          <span class="brand-title">SARPRAS</span>
+          <span class="brand-subtitle">Asset Management</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <!-- DASHBOARD -->
+        <div class="nav-section-title">Dashboard</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="dashboard.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"/>
+                <rect x="14" y="3" width="7" height="7"/>
+                <rect x="14" y="14" width="7" height="7"/>
+                <rect x="3" y="14" width="7" height="7"/>
+              </svg>
+              <span>Dashboard</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- DATA MASTER -->
+        <div class="nav-section-title">Data Master</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="data-master.html?tab=sarana" class="nav-link active" data-master-nav="sarana">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                <line x1="12" y1="22.08" x2="12" y2="12"/>
+              </svg>
+              <span>Data Sarana</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="data-master.html?tab=prasarana" class="nav-link" data-master-nav="prasarana">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+                <line x1="9" y1="22" x2="9" y2="22.01"/>
+                <line x1="15" y1="22" x2="15" y2="22.01"/>
+                <line x1="9" y1="6" x2="9.01" y2="6"/>
+                <line x1="15" y1="6" x2="15.01" y2="6"/>
+              </svg>
+              <span>Data Prasarana</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="data-master.html?tab=kategori" class="nav-link" data-master-nav="kategori">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                <line x1="7" y1="7" x2="7.01" y2="7"/>
+              </svg>
+              <span>Data Kategori</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="data-master.html?tab=lokasi" class="nav-link" data-master-nav="lokasi">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Data Lokasi</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- INVENTARIS -->
+        <div class="nav-section-title">Inventaris</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="data-master.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>
+                <path d="m3.3 7 8.7 5 8.7-5"/>
+                <path d="M12 22V12"/>
+              </svg>
+              <span>Data Inventaris</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="dashboard.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+              <span>Kondisi Aset</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="laporan.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 14 14"/>
+              </svg>
+              <span>Riwayat Inventaris</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- PENGAJUAN -->
+        <div class="nav-section-title">Pengajuan</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="form.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="12" y1="18" x2="12" y2="12"/>
+                <line x1="9" y1="15" x2="15" y2="15"/>
+              </svg>
+              <span>Pengajuan Sarana</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="dashboard.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+              <span>Status Pengajuan</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- PELAPORAN -->
+        <div class="nav-section-title">Pelaporan</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="laporan.html" class="nav-link">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+                <line x1="6" y1="20" x2="6" y2="14"/>
+              </svg>
+              <span>Laporan</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Sidebar Storage & Logout Widget -->
+      <div class="sidebar-footer">
+        <div class="storage-card">
+          <div class="storage-header">
+            <span>Storage System</span>
+            <span class="storage-percent">68%</span>
+          </div>
+          <div class="storage-bar-bg">
+            <div class="storage-bar-fill"></div>
+          </div>
+          <div class="storage-desc">6.8 GB dari 10 GB terpakai</div>
+        </div>
+
+        <a href="../index.html" class="btn-logout">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+            <polyline points="16 17 21 12 16 7"/>
+            <line x1="21" y1="12" x2="9" y2="12"/>
+          </svg>
+          <span>Keluar Sistem</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ==================== MAIN CONTENT WRAPPER ==================== -->
+    <div class="main-wrapper">
+      <!-- HEADER NAVBAR -->
+      <header class="top-header">
+        <div class="header-left">
+          <button class="btn-toggle-sidebar" aria-label="Toggle Sidebar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+
+          <!-- Search Bar -->
+          <div class="header-search">
+            <div class="search-input-wrap" role="button" tabindex="0">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input type="text" placeholder="Cari aset, lokasi, atau pengguna..." readonly>
+              <span class="search-shortcut">⌘K</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <!-- Light / Dark Mode Toggle Switch -->
+          <div class="theme-switcher">
+            <button class="theme-btn active" data-theme-toggle="light" title="Mode Terang">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="5"/>
+                <line x1="12" y1="1" x2="12" y2="3"/>
+                <line x1="12" y1="21" x2="12" y2="23"/>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                <line x1="1" y1="12" x2="3" y2="12"/>
+                <line x1="21" y1="12" x2="23" y2="12"/>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+              </svg>
+              <span>Light</span>
+            </button>
+            <button class="theme-btn" data-theme-toggle="dark" title="Mode Gelap">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+              <span>Dark</span>
+            </button>
+          </div>
+
+          <!-- Dynamic Today Date -->
+          <div class="date-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            <span id="headerCurrentDate">Hari ini: 22 November 2024</span>
+          </div>
+
+          <!-- Notification Bell -->
+          <button class="btn-notif" aria-label="Notifikasi" onclick="showToast('Data master disinkronkan secara real-time', 'info')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+            </svg>
+            <span class="notif-badge"></span>
+          </button>
+
+          <!-- User Profile Chip -->
+          <div class="user-profile-chip">
+            <div class="profile-avatar">AS</div>
+            <div class="profile-text">
+              <span class="profile-name">Admin Sarpras</span>
+              <span class="profile-role">Administrator</span>
+            </div>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <!-- CONTENT AREA -->
+      <main class="content-area">
+        <!-- Breadcrumb & Top Bar -->
+        <div class="page-top-bar">
+          <div>
+            <div class="breadcrumb-nav">
+              <a href="dashboard.html">SARPRAS</a>
+              <span>/</span>
+              <span>DATA MASTER</span>
+              <span>/</span>
+              <span id="breadcrumbCurrentTab">SARANA</span>
+            </div>
+            <h1 class="page-title" id="pageMasterTitle">Data Sarana</h1>
+            <p class="page-subtitle" id="pageMasterSubtitle">Kelola data inventaris sarana dan perlengkapan operasional.</p>
+          </div>
+          <div class="page-actions">
+            <button class="btn btn-secondary" onclick="exportDataToCSV()" title="Ekspor data ke file CSV">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Ekspor CSV</span>
+            </button>
+            <a href="form.html" class="btn btn-primary" id="btnTambahMaster">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+              <span id="btnTambahText">+ Tambah Sarana</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- TAB NAVIGATION (Data Master: Sarana, Prasarana, Kategori, Lokasi) -->
+        <div class="tab-nav-wrapper">
+          <button class="tab-nav-btn active" data-tab-btn="sarana" onclick="switchMasterTab('sarana')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+              <line x1="12" y1="22.08" x2="12" y2="12"/>
+            </svg>
+            <span>Data Sarana</span>
+            <span class="tab-badge" id="badgeCountSarana">0</span>
+          </button>
+          <button class="tab-nav-btn" data-tab-btn="prasarana" onclick="switchMasterTab('prasarana')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+              <line x1="9" y1="22" x2="9" y2="22.01"/>
+              <line x1="15" y1="22" x2="15" y2="22.01"/>
+              <line x1="9" y1="6" x2="9.01" y2="6"/>
+              <line x1="15" y1="6" x2="15.01" y2="6"/>
+            </svg>
+            <span>Data Prasarana</span>
+            <span class="tab-badge" id="badgeCountPrasarana">0</span>
+          </button>
+          <button class="tab-nav-btn" data-tab-btn="kategori" onclick="switchMasterTab('kategori')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+              <line x1="7" y1="7" x2="7.01" y2="7"/>
+            </svg>
+            <span>Data Kategori</span>
+            <span class="tab-badge" id="badgeCountKategori">0</span>
+          </button>
+          <button class="tab-nav-btn" data-tab-btn="lokasi" onclick="switchMasterTab('lokasi')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Data Lokasi</span>
+            <span class="tab-badge" id="badgeCountLokasi">0</span>
+          </button>
+        </div>
+
+        <!-- MASTER TABLE CARD -->
+        <div class="table-card">
+          <!-- Table Controls (Search, Filters, Actions) -->
+          <div class="table-controls">
+            <div class="controls-left">
+              <div class="table-search-input">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"/>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+                <input type="text" id="tableSearchInput" placeholder="Cari data berdasarkan nama, kode, lokasi...">
+              </div>
+            </div>
+
+            <div class="controls-right">
+              <!-- Dynamic Filter 1 -->
+              <select id="filterPrimary" class="filter-select" aria-label="Filter Utama">
+                <option value="all">Semua Kategori</option>
+              </select>
+
+              <!-- Dynamic Filter 2 (Kondisi/Status) -->
+              <select id="filterSecondary" class="filter-select" aria-label="Filter Kondisi">
+                <option value="all">Semua Kondisi</option>
+              </select>
+
+              <!-- Reset Data Helper -->
+              <button class="action-btn" title="Reset Mock Data Default" onclick="handleResetData()">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="1 4 1 10 7 10"/>
+                  <polyline points="23 20 23 14 17 14"/>
+                  <path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4l-4.64 4.36A9 9 0 0 1 3.51 15"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Table Content -->
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr id="masterTableHeadRow">
+                  <!-- Dynamically Rendered by JavaScript -->
+                </tr>
+              </thead>
+              <tbody id="masterTableBody">
+                <!-- Dynamically Rendered by JavaScript -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Table Footer & Pagination -->
+          <div class="table-footer">
+            <div id="tableInfoText">Menampilkan data...</div>
+            <div class="pagination-controls" id="paginationControls">
+              <button class="page-btn" id="prevPageBtn" title="Halaman Sebelumnya">‹</button>
+              <div id="pageNumberButtons" style="display: inline-flex; gap: 4px;"></div>
+              <button class="page-btn" id="nextPageBtn" title="Halaman Selanjutnya">›</button>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- APP FOOTER -->
+      <footer class="app-footer">
+        <div>
+          <strong>SARPRAS Asset Management</strong> — Sistem Informasi Manajemen Sarana dan Prasarana
+        </div>
+        <div>
+          © 2026 Terintegrasi • Dikembangkan untuk Praktikum Pemrograman Web
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL DETAIL SARANA ==================== -->
+  <dialog id="detailModal" class="custom-modal">
+    <div class="modal-header">
+      <h3 id="modalDetailTitle">Detail Sarana</h3>
+      <button class="modal-close-btn" data-modal-close aria-label="Tutup">✕</button>
+    </div>
+    <div class="modal-body" id="modalDetailContent">
+      <!-- Injected by JavaScript -->
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" data-modal-close>Tutup</button>
+      <a href="#" id="modalDetailEditBtn" class="btn btn-primary">Edit Sarana</a>
+    </div>
+  </dialog>
+
+  <!-- ==================== MODAL KONFIRMASI HAPUS ==================== -->
+  <dialog id="deleteModal" class="custom-modal">
+    <div class="modal-header">
+      <h3 style="color: var(--status-danger-text);">Konfirmasi Hapus</h3>
+      <button class="modal-close-btn" data-modal-close aria-label="Tutup">✕</button>
+    </div>
+    <div class="modal-body">
+      <div style="display: flex; gap: 16px; align-items: flex-start;">
+        <div style="width: 44px; height: 44px; border-radius: var(--border-radius-md); background-color: var(--status-danger-bg); color: var(--status-danger-text); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="3 6 5 6 21 6"/>
+            <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+            <line x1="10" y1="11" x2="10" y2="17"/>
+            <line x1="14" y1="11" x2="14" y2="17"/>
+          </svg>
+        </div>
+        <div>
+          <p style="font-weight: 700; margin-bottom: 4px; color: var(--text-main);">Yakin ingin menghapus sarana ini?</p>
+          <p style="color: var(--text-secondary); font-size: 0.88rem;" id="deleteConfirmText">
+            Item sarana yang dihapus tidak dapat dipulihkan kembali dari sistem.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" data-modal-close>Batal</button>
+      <button class="btn btn-danger" id="btnExecuteDelete">Hapus Permanen</button>
+    </div>
+  </dialog>
+
+  <!-- SPOTLIGHT SEARCH MODAL (Ctrl+K) -->
+  <dialog id="searchModal" class="custom-modal">
+    <div class="spotlight-search-box">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <input type="text" id="spotlightInput" placeholder="Ketik nama aset, kode, atau lokasi untuk mencari...">
+      <button class="modal-close-btn" aria-label="Tutup">✕</button>
+    </div>
+    <div id="spotlightResults" class="spotlight-results"></div>
+  </dialog>
+
+  <script src="../assets/js/app.js"></script>
+  <script>
+    // --- Data Master Multi-Tab Controller (Sarana, Prasarana, Kategori, Lokasi) ---
+    let currentTab = "sarana";
+    let currentPage = 1;
+    const itemsPerPage = 5;
+    let pendingDeleteId = null;
+    let pendingDeleteTab = "sarana";
+
+    // Tab Configuration Metadata
+    const TAB_CONFIG = {
+      sarana: {
+        title: "Data Sarana",
+        subtitle: "Kelola data inventaris sarana dan peralatan operasional kampus.",
+        breadcrumb: "SARANA",
+        btnText: "+ Tambah Sarana",
+        btnUrl: "form.html?type=sarana",
+        headers: ["NO", "KODE SARANA", "NAMA SARANA", "KATEGORI", "LOKASI", "JUMLAH", "KONDISI", "AKSI"],
+        getData: getAllSarana,
+        deleteFn: deleteSarana,
+        exportPrefix: "SARPRAS_Data_Sarana"
+      },
+      prasarana: {
+        title: "Data Prasarana",
+        subtitle: "Kelola data gedung, ruangan, laboratorium, dan fasilitas fisik terpadu.",
+        breadcrumb: "PRASARANA",
+        btnText: "+ Tambah Prasarana",
+        btnUrl: "form.html?type=prasarana",
+        headers: ["NO", "KODE PRASARANA", "NAMA FASILITAS", "JENIS / FUNGSI", "LOKASI / GEDUNG", "LUAS & KAPASITAS", "KONDISI", "AKSI"],
+        getData: getAllPrasarana,
+        deleteFn: deletePrasarana,
+        exportPrefix: "SARPRAS_Data_Prasarana"
+      },
+      kategori: {
+        title: "Data Kategori",
+        subtitle: "Kelola pengelompokan dan klasifikasi seluruh aset sarana & prasarana.",
+        breadcrumb: "KATEGORI",
+        btnText: "+ Tambah Kategori",
+        btnUrl: "form.html?type=kategori",
+        headers: ["NO", "KODE KATEGORI", "NAMA KATEGORI", "TIPE ASET", "DESKRIPSI KLASIFIKASI", "TOTAL ASET", "STATUS", "AKSI"],
+        getData: getAllKategori,
+        deleteFn: deleteKategori,
+        exportPrefix: "SARPRAS_Data_Kategori"
+      },
+      lokasi: {
+        title: "Data Lokasi",
+        subtitle: "Kelola data penempatan gedung, lantai, dan titik ruangan aset.",
+        breadcrumb: "LOKASI",
+        btnText: "+ Tambah Lokasi",
+        btnUrl: "form.html?type=lokasi",
+        headers: ["NO", "KODE LOKASI", "NAMA RUANGAN / TITIK", "GEDUNG", "LANTAI", "PENANGGUNG JAWAB (PIC)", "TOTAL ASET", "AKSI"],
+        getData: getAllLokasi,
+        deleteFn: deleteLokasi,
+        exportPrefix: "SARPRAS_Data_Lokasi"
+      }
+    };
+
+    function switchMasterTab(tabName, updateUrl = true) {
+      if (!TAB_CONFIG[tabName]) tabName = "sarana";
+      currentTab = tabName;
+      currentPage = 1;
+
+      if (updateUrl) {
+        const newUrl = `${window.location.pathname}?tab=${tabName}`;
+        window.history.pushState({ tab: tabName }, "", newUrl);
+      }
+
+      // 1. Update Tab Buttons Active State
+      document.querySelectorAll(".tab-nav-btn").forEach(btn => {
+        if (btn.getAttribute("data-tab-btn") === tabName) {
+          btn.classList.add("active");
+        } else {
+          btn.classList.remove("active");
+        }
+      });
+
+      // 2. Update Sidebar Active Link
+      document.querySelectorAll(".nav-link[data-master-nav]").forEach(link => {
+        if (link.getAttribute("data-master-nav") === tabName) {
+          link.classList.add("active");
+        } else {
+          link.classList.remove("active");
+        }
+      });
+
+      // 3. Update Page Header, Breadcrumb, and Add Button
+      const cfg = TAB_CONFIG[tabName];
+      document.getElementById("pageMasterTitle").textContent = cfg.title;
+      document.getElementById("pageMasterSubtitle").textContent = cfg.subtitle;
+      document.getElementById("breadcrumbCurrentTab").textContent = cfg.breadcrumb;
+      document.getElementById("btnTambahText").textContent = cfg.btnText;
+      document.getElementById("btnTambahMaster").href = cfg.btnUrl;
+
+      // 4. Update Filter Dropdowns
+      setupFilterOptions();
+
+      // 5. Update Table Header
+      renderTableHeader();
+
+      // 6. Update Badges & Render Table Rows
+      updateTabBadges();
+      renderTable();
+    }
+
+    function updateTabBadges() {
+      const saranaList = getAllSarana();
+      const prasaranaList = getAllPrasarana();
+      const kategoriList = getAllKategori();
+      const lokasiList = getAllLokasi();
+
+      const elSarana = document.getElementById("badgeCountSarana");
+      const elPrasarana = document.getElementById("badgeCountPrasarana");
+      const elKategori = document.getElementById("badgeCountKategori");
+      const elLokasi = document.getElementById("badgeCountLokasi");
+
+      if (elSarana) elSarana.textContent = saranaList.length;
+      if (elPrasarana) elPrasarana.textContent = prasaranaList.length;
+      if (elKategori) elKategori.textContent = kategoriList.length;
+      if (elLokasi) elLokasi.textContent = lokasiList.length;
+    }
+
+    function setupFilterOptions() {
+      const filterPrim = document.getElementById("filterPrimary");
+      const filterSec = document.getElementById("filterSecondary");
+
+      if (currentTab === "sarana") {
+        filterPrim.style.display = "inline-block";
+        filterSec.style.display = "inline-block";
+        filterPrim.innerHTML = `
+          <option value="all">Semua Kategori</option>
+          <option value="Elektronik">Elektronik</option>
+          <option value="Furnitur">Furnitur</option>
+          <option value="Fasilitas Laboratorium">Fasilitas Laboratorium</option>
+          <option value="Infrastruktur IT">Infrastruktur IT</option>
+        `;
+        filterSec.innerHTML = `
+          <option value="all">Semua Kondisi</option>
+          <option value="Baik">Baik</option>
+          <option value="Rusak Ringan">Rusak Ringan</option>
+          <option value="Rusak Berat">Rusak Berat</option>
+        `;
+      } else if (currentTab === "prasarana") {
+        filterPrim.style.display = "inline-block";
+        filterSec.style.display = "inline-block";
+        filterPrim.innerHTML = `
+          <option value="all">Semua Jenis Fasilitas</option>
+          <option value="Gedung Kantor & Administrasi">Gedung Kantor</option>
+          <option value="Ruang Laboratorium">Ruang Lab</option>
+          <option value="Ruang Khusus Infrastruktur">Infrastruktur IT</option>
+          <option value="Aula / Gedung Pertemuan">Aula / Pertemuan</option>
+          <option value="Fasilitas Olahraga">Fasilitas Olahraga</option>
+          <option value="Ruang Rapat">Ruang Rapat</option>
+        `;
+        filterSec.innerHTML = `
+          <option value="all">Semua Kondisi</option>
+          <option value="Baik">Baik</option>
+          <option value="Rusak Ringan">Rusak Ringan</option>
+          <option value="Rusak Berat">Rusak Berat</option>
+        `;
+      } else if (currentTab === "kategori") {
+        filterPrim.style.display = "inline-block";
+        filterSec.style.display = "none";
+        filterPrim.innerHTML = `
+          <option value="all">Semua Tipe Aset</option>
+          <option value="Sarana">Sarana</option>
+          <option value="Prasarana">Prasarana</option>
+          <option value="Sarana & Prasarana">Sarana & Prasarana</option>
+        `;
+      } else if (currentTab === "lokasi") {
+        filterPrim.style.display = "inline-block";
+        filterSec.style.display = "none";
+        filterPrim.innerHTML = `
+          <option value="all">Semua Gedung</option>
+          <option value="Gedung Utama Rektorat">Gedung Utama</option>
+          <option value="Gedung B (Teknologi)">Gedung B (Teknologi)</option>
+          <option value="Gedung C (Sains Terapan)">Gedung C (Sains)</option>
+          <option value="Gedung Perkuliahan A">Gedung Perkuliahan A</option>
+        `;
+      }
+    }
+
+    function renderTableHeader() {
+      const cfg = TAB_CONFIG[currentTab];
+      const theadRow = document.getElementById("masterTableHeadRow");
+      theadRow.innerHTML = cfg.headers.map((h, i) => {
+        if (i === 0) return `<th style="width: 50px;">${h}</th>`;
+        if (i === cfg.headers.length - 1) return `<th style="text-align: right; width: 120px;">${h}</th>`;
+        return `<th>${h}</th>`;
+      }).join("");
+    }
+
+    function renderTable() {
+      const cfg = TAB_CONFIG[currentTab];
+      const allItems = cfg.getData();
+      const searchQuery = (document.getElementById("tableSearchInput")?.value || "").toLowerCase().trim();
+      const filterPrimVal = document.getElementById("filterPrimary")?.value || "all";
+      const filterSecVal = document.getElementById("filterSecondary")?.value || "all";
+
+      // Filter Data
+      const filtered = allItems.filter(item => {
+        // Text Search
+        let matchesSearch = !searchQuery;
+        if (!matchesSearch) {
+          const searchableText = Object.values(item).join(" ").toLowerCase();
+          matchesSearch = searchableText.includes(searchQuery);
+        }
+
+        // Dropdown Filters
+        let matchesPrim = true;
+        let matchesSec = true;
+
+        if (currentTab === "sarana") {
+          matchesPrim = filterPrimVal === "all" || item.kategori === filterPrimVal;
+          matchesSec = filterSecVal === "all" || item.kondisi === filterSecVal;
+        } else if (currentTab === "prasarana") {
+          matchesPrim = filterPrimVal === "all" || item.jenis === filterPrimVal;
+          matchesSec = filterSecVal === "all" || item.kondisi === filterSecVal;
+        } else if (currentTab === "kategori") {
+          matchesPrim = filterPrimVal === "all" || item.tipeAset === filterPrimVal;
+        } else if (currentTab === "lokasi") {
+          matchesPrim = filterPrimVal === "all" || item.gedung === filterPrimVal;
+        }
+
+        return matchesSearch && matchesPrim && matchesSec;
+      });
+
+      // Pagination Calculation
+      const totalItems = filtered.length;
+      const totalPages = Math.ceil(totalItems / itemsPerPage) || 1;
+      if (currentPage > totalPages) currentPage = totalPages;
+
+      const startIndex = (currentPage - 1) * itemsPerPage;
+      const paginatedItems = filtered.slice(startIndex, startIndex + itemsPerPage);
+
+      // Render Table Rows
+      const tbody = document.getElementById("masterTableBody");
+      if (paginatedItems.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="${cfg.headers.length}" style="text-align: center; padding: 48px; color: var(--text-muted);">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin: 0 auto 12px; opacity: 0.5;">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <div>Tidak ada data ${cfg.title.toLowerCase()} yang sesuai dengan pencarian atau filter.</div>
+            </td>
+          </tr>
+        `;
+      } else {
+        tbody.innerHTML = paginatedItems.map((item, idx) => {
+          const rowNumber = String(startIndex + idx + 1).padStart(2, "0");
+          return renderRowByTab(item, rowNumber);
+        }).join("");
+      }
+
+      // Update Footer Info
+      const startDisplay = totalItems === 0 ? 0 : startIndex + 1;
+      const endDisplay = Math.min(startIndex + itemsPerPage, totalItems);
+      document.getElementById("tableInfoText").textContent = `Menampilkan ${startDisplay} - ${endDisplay} dari ${totalItems} data (${cfg.title})`;
+
+      // Render Pagination Buttons
+      const prevBtn = document.getElementById("prevPageBtn");
+      const nextBtn = document.getElementById("nextPageBtn");
+      if (prevBtn) prevBtn.disabled = currentPage <= 1;
+      if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
+
+      const btnContainer = document.getElementById("pageNumberButtons");
+      if (btnContainer) {
+        btnContainer.innerHTML = Array.from({ length: totalPages }, (_, i) => i + 1).map(page => `
+          <button class="page-btn ${page === currentPage ? 'active' : ''}" onclick="goToPage(${page})">${page}</button>
+        `).join("");
+      }
+    }
+
+    function renderRowByTab(item, rowNumber) {
+      if (currentTab === "sarana") {
+        let badgeClass = "badge-good";
+        if (item.kondisi === "Rusak Ringan") badgeClass = "badge-warning";
+        if (item.kondisi === "Rusak Berat") badgeClass = "badge-danger";
+
+        return `
+          <tr>
+            <td style="color: var(--text-muted); font-size: 0.8rem; font-weight: 600;">${rowNumber}</td>
+            <td class="table-code">${item.kode}</td>
+            <td class="table-asset-name">${item.nama}</td>
+            <td>${item.kategori}</td>
+            <td>${item.lokasi}</td>
+            <td><strong>${item.jumlah}</strong> Unit</td>
+            <td>
+              <span class="badge ${badgeClass}">
+                <span class="badge-dot"></span>
+                <span>${item.kondisi}</span>
+              </span>
+            </td>
+            <td>${renderActionButtons(item.id, item.nama)}</td>
+          </tr>
+        `;
+      }
+
+      if (currentTab === "prasarana") {
+        let badgeClass = "badge-good";
+        if (item.kondisi === "Rusak Ringan") badgeClass = "badge-warning";
+        if (item.kondisi === "Rusak Berat") badgeClass = "badge-danger";
+
+        return `
+          <tr>
+            <td style="color: var(--text-muted); font-size: 0.8rem; font-weight: 600;">${rowNumber}</td>
+            <td class="table-code">${item.kode}</td>
+            <td class="table-asset-name">${item.nama}</td>
+            <td><span style="font-weight: 500;">${item.jenis}</span></td>
+            <td>${item.lokasi}</td>
+            <td><strong>${item.luas} m²</strong> • ${item.kapasitas} Org</td>
+            <td>
+              <span class="badge ${badgeClass}">
+                <span class="badge-dot"></span>
+                <span>${item.kondisi}</span>
+              </span>
+            </td>
+            <td>${renderActionButtons(item.id, item.nama)}</td>
+          </tr>
+        `;
+      }
+
+      if (currentTab === "kategori") {
+        return `
+          <tr>
+            <td style="color: var(--text-muted); font-size: 0.8rem; font-weight: 600;">${rowNumber}</td>
+            <td class="table-code">${item.kode}</td>
+            <td class="table-asset-name">${item.nama}</td>
+            <td><span class="badge badge-info" style="font-size: 0.78rem;">${item.tipeAset}</span></td>
+            <td style="max-width: 280px; font-size: 0.84rem; color: var(--text-secondary);">${item.deskripsi}</td>
+            <td><strong>${item.totalItem}</strong> Aset</td>
+            <td>
+              <span class="badge badge-good">
+                <span class="badge-dot"></span>
+                <span>${item.status}</span>
+              </span>
+            </td>
+            <td>${renderActionButtons(item.id, item.nama)}</td>
+          </tr>
+        `;
+      }
+
+      if (currentTab === "lokasi") {
+        return `
+          <tr>
+            <td style="color: var(--text-muted); font-size: 0.8rem; font-weight: 600;">${rowNumber}</td>
+            <td class="table-code">${item.kode}</td>
+            <td class="table-asset-name">${item.nama}</td>
+            <td>${item.gedung}</td>
+            <td><span class="badge badge-info" style="font-size: 0.76rem;">${item.lantai}</span></td>
+            <td>${item.penanggungJawab}</td>
+            <td><strong>${item.totalAset}</strong> Unit</td>
+            <td>${renderActionButtons(item.id, item.nama)}</td>
+          </tr>
+        `;
+      }
+    }
+
+    function renderActionButtons(id, name) {
+      return `
+        <div class="table-actions" style="justify-content: flex-end;">
+          <button class="action-btn" title="Lihat Detail" onclick="viewMasterDetail('${id}')">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+          <a href="form.html?type=${currentTab}&id=${id}" class="action-btn" title="Edit Data">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 20h9"/>
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+            </svg>
+          </a>
+          <button class="action-btn btn-delete" title="Hapus Data" onclick="promptDelete('${id}', '${name}')">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="3 6 5 6 21 6"/>
+              <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+            </svg>
+          </button>
+        </div>
+      `;
+    }
+
+    function goToPage(page) {
+      currentPage = page;
+      renderTable();
+    }
+
+    // View Detail Modal Dynamic Renderer
+    function viewMasterDetail(id) {
+      if (currentTab === "sarana") {
+        const item = getSaranaById(id);
+        if (!item) return showToast("Data sarana tidak ditemukan", "error");
+
+        document.getElementById("modalDetailTitle").textContent = `${item.kode} — ${item.nama}`;
+        document.getElementById("modalDetailEditBtn").href = `form.html?type=sarana&id=${item.id}`;
+
+        let badgeClass = "badge-good";
+        if (item.kondisi === "Rusak Ringan") badgeClass = "badge-warning";
+        if (item.kondisi === "Rusak Berat") badgeClass = "badge-danger";
+        const formattedPrice = item.harga ? new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR' }).format(item.harga) : '—';
+
+        document.getElementById("modalDetailContent").innerHTML = `
+          <div style="display: flex; gap: 20px; margin-bottom: 20px; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 220px;">
+              <div style="font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; margin-bottom: 4px;">Kondisi Operasional</div>
+              <span class="badge ${badgeClass}" style="font-size: 0.82rem; padding: 6px 12px;">
+                <span class="badge-dot"></span>
+                <span>${item.kondisi}</span>
+              </span>
+
+              <div style="margin-top: 14px; font-size: 0.88rem;">
+                <div style="color: var(--text-muted);">Kategori: <strong style="color: var(--text-main);">${item.kategori}</strong></div>
+                <div style="color: var(--text-muted); margin-top: 4px;">Lokasi: <strong style="color: var(--text-main);">${item.lokasi}</strong></div>
+                <div style="color: var(--text-muted); margin-top: 4px;">Jumlah Unit: <strong style="color: var(--text-main);">${item.jumlah} Unit</strong></div>
+              </div>
+            </div>
+
+            <div style="background-color: var(--bg-subtle); padding: 14px; border-radius: var(--border-radius-md); border: 1px solid var(--border-color); width: 220px; text-align: center;">
+              <div style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 6px;">KODE BARCODE RESMI</div>
+              <div style="font-family: 'JetBrains Mono', monospace; font-size: 1.15rem; font-weight: 800; letter-spacing: 2px; color: var(--primary); padding: 8px; border: 1px dashed var(--primary); border-radius: 6px; background-color: var(--bg-card);">
+                *${item.kode}*
+              </div>
+              <div style="font-size: 0.7rem; color: var(--text-muted); margin-top: 6px;">Tercatat pada Master Sarana</div>
+            </div>
+          </div>
+
+          <div style="border-top: 1px solid var(--border-subtle); padding-top: 14px; margin-top: 14px;">
+            <h4 style="font-size: 0.88rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Spesifikasi Teknis:</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary); background-color: var(--bg-subtle); padding: 12px; border-radius: var(--border-radius-sm);">
+              ${item.spesifikasi || 'Spesifikasi standar operasional terpadu.'}
+            </p>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; font-size: 0.82rem;">
+            <div>Sumber Pengadaan: <strong style="color: var(--text-main);">${item.sumberDana || 'BOS 2024'}</strong></div>
+            <div>Tanggal Perolehan: <strong style="color: var(--text-main);">${item.tanggal || '15 Maret 2024'}</strong></div>
+            <div>Estimasi Nilai Unit: <strong style="color: var(--text-main);">${formattedPrice}</strong></div>
+          </div>
+        `;
+      } else if (currentTab === "prasarana") {
+        const item = getPrasaranaById(id);
+        if (!item) return showToast("Data prasarana tidak ditemukan", "error");
+
+        document.getElementById("modalDetailTitle").textContent = `${item.kode} — ${item.nama}`;
+        document.getElementById("modalDetailEditBtn").href = `form.html?type=prasarana&id=${item.id}`;
+
+        let badgeClass = item.kondisi === "Baik" ? "badge-good" : (item.kondisi === "Rusak Ringan" ? "badge-warning" : "badge-danger");
+
+        document.getElementById("modalDetailContent").innerHTML = `
+          <div style="display: flex; gap: 20px; margin-bottom: 20px; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 220px;">
+              <div style="font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; margin-bottom: 4px;">Kondisi Fisik Fasilitas</div>
+              <span class="badge ${badgeClass}" style="font-size: 0.82rem; padding: 6px 12px;">
+                <span class="badge-dot"></span>
+                <span>${item.kondisi}</span>
+              </span>
+
+              <div style="margin-top: 14px; font-size: 0.88rem;">
+                <div style="color: var(--text-muted);">Jenis / Fungsi: <strong style="color: var(--text-main);">${item.jenis}</strong></div>
+                <div style="color: var(--text-muted); margin-top: 4px;">Lokasi: <strong style="color: var(--text-main);">${item.lokasi}</strong></div>
+                <div style="color: var(--text-muted); margin-top: 4px;">Luas Fasilitas: <strong style="color: var(--text-main);">${item.luas} m²</strong></div>
+                <div style="color: var(--text-muted); margin-top: 4px;">Kapasitas Maksimal: <strong style="color: var(--text-main);">${item.kapasitas} Orang</strong></div>
+              </div>
+            </div>
+
+            <div style="background-color: var(--bg-subtle); padding: 14px; border-radius: var(--border-radius-md); border: 1px solid var(--border-color); width: 220px; text-align: center;">
+              <div style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 6px;">KODE PRASARANA</div>
+              <div style="font-family: 'JetBrains Mono', monospace; font-size: 1.15rem; font-weight: 800; letter-spacing: 2px; color: var(--primary); padding: 8px; border: 1px dashed var(--primary); border-radius: 6px; background-color: var(--bg-card);">
+                *${item.kode}*
+              </div>
+              <div style="font-size: 0.7rem; color: var(--text-muted); margin-top: 6px;">Tercatat pada Master Prasarana</div>
+            </div>
+          </div>
+
+          <div style="border-top: 1px solid var(--border-subtle); padding-top: 14px; margin-top: 14px;">
+            <h4 style="font-size: 0.88rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Deskripsi Fasilitas & Fasilitas Terpasang:</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary); background-color: var(--bg-subtle); padding: 12px; border-radius: var(--border-radius-sm);">
+              ${item.deskripsi}
+            </p>
+          </div>
+
+          <div style="margin-top: 14px; font-size: 0.84rem; padding: 10px; background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px;">
+            Penanggung Jawab Fasilitas: <strong style="color: var(--text-main);">${item.penanggungJawab}</strong>
+          </div>
+        `;
+      } else if (currentTab === "kategori") {
+        const item = getKategoriById(id);
+        if (!item) return showToast("Data kategori tidak ditemukan", "error");
+
+        document.getElementById("modalDetailTitle").textContent = `${item.kode} — ${item.nama}`;
+        document.getElementById("modalDetailEditBtn").href = `form.html?type=kategori&id=${item.id}`;
+
+        document.getElementById("modalDetailContent").innerHTML = `
+          <div style="margin-bottom: 16px;">
+            <div style="font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; margin-bottom: 4px;">Tipe Klasifikasi</div>
+            <span class="badge badge-info" style="font-size: 0.84rem; padding: 6px 12px;">${item.tipeAset}</span>
+          </div>
+
+          <div style="font-size: 0.88rem; margin-bottom: 14px;">
+            <div style="color: var(--text-muted);">Nama Kategori: <strong style="color: var(--text-main);">${item.nama}</strong></div>
+            <div style="color: var(--text-muted); margin-top: 6px;">Total Item Aset Terdaftar: <strong style="color: var(--primary);">${item.totalItem} Aset</strong></div>
+            <div style="color: var(--text-muted); margin-top: 6px;">Status: <strong style="color: var(--status-good-text);">${item.status}</strong></div>
+          </div>
+
+          <div style="border-top: 1px solid var(--border-subtle); padding-top: 14px;">
+            <h4 style="font-size: 0.88rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Deskripsi Klasifikasi:</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary); background-color: var(--bg-subtle); padding: 12px; border-radius: var(--border-radius-sm);">
+              ${item.deskripsi}
+            </p>
+          </div>
+        `;
+      } else if (currentTab === "lokasi") {
+        const item = getLokasiById(id);
+        if (!item) return showToast("Data lokasi tidak ditemukan", "error");
+
+        document.getElementById("modalDetailTitle").textContent = `${item.kode} — ${item.nama}`;
+        document.getElementById("modalDetailEditBtn").href = `form.html?type=lokasi&id=${item.id}`;
+
+        document.getElementById("modalDetailContent").innerHTML = `
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; font-size: 0.88rem; margin-bottom: 16px;">
+            <div>Gedung: <strong style="color: var(--text-main);">${item.gedung}</strong></div>
+            <div>Posisi Lantai: <span class="badge badge-info">${item.lantai}</span></div>
+            <div>Penanggung Jawab: <strong style="color: var(--text-main);">${item.penanggungJawab}</strong></div>
+            <div>Total Aset Ditempatkan: <strong style="color: var(--primary);">${item.totalAset} Unit</strong></div>
+          </div>
+
+          <div style="background-color: var(--bg-subtle); padding: 14px; border-radius: 8px; font-size: 0.85rem; color: var(--text-secondary);">
+            Ruangan/titik ini terdaftar resmi dalam peta denah sarana & prasarana institusi.
+          </div>
+        `;
+      }
+
+      openModal("detailModal");
+    }
+
+    // Prompt Delete Confirmation
+    function promptDelete(id, name) {
+      pendingDeleteId = id;
+      pendingDeleteTab = currentTab;
+      const cfg = TAB_CONFIG[currentTab];
+      document.getElementById("deleteConfirmText").textContent = `Apakah Anda yakin ingin menghapus "${name}" (${id}) dari daftar ${cfg.title.toLowerCase()}?`;
+      openModal("deleteModal");
+    }
+
+    // Execute Delete
+    document.getElementById("btnExecuteDelete")?.addEventListener("click", () => {
+      if (pendingDeleteId) {
+        const cfg = TAB_CONFIG[pendingDeleteTab];
+        const success = cfg.deleteFn(pendingDeleteId);
+        closeModal("deleteModal");
+        if (success) {
+          showToast(`${cfg.title} ${pendingDeleteId} berhasil dihapus!`, "success");
+          updateTabBadges();
+          renderTable();
+        } else {
+          showToast("Gagal menghapus data.", "error");
+        }
+        pendingDeleteId = null;
+      }
+    });
+
+    // Reset default mock data
+    function handleResetData() {
+      if (confirm("Reset seluruh data master (Sarana, Prasarana, Kategori, Lokasi) ke data bawaan awal?")) {
+        resetToDefault();
+        showToast("Seluruh data master berhasil direset ke pengaturan awal!", "info");
+        updateTabBadges();
+        renderTable();
+      }
+    }
+
+    // Export Active Tab Data to CSV
+    function exportDataToCSV() {
+      const cfg = TAB_CONFIG[currentTab];
+      const data = cfg.getData();
+      let csvContent = "data:text/csv;charset=utf-8,";
+
+      if (currentTab === "sarana") {
+        csvContent += "No,Kode Sarana,Nama Sarana,Kategori,Lokasi,Jumlah,Kondisi,Harga,Sumber Dana,Tanggal\n";
+        data.forEach((item, index) => {
+          csvContent += [index + 1, `"${item.kode}"`, `"${item.nama}"`, `"${item.kategori}"`, `"${item.lokasi}"`, item.jumlah, `"${item.kondisi}"`, item.harga || 0, `"${item.sumberDana || ''}"`, `"${item.tanggal || ''}"`].join(",") + "\n";
+        });
+      } else if (currentTab === "prasarana") {
+        csvContent += "No,Kode Prasarana,Nama Fasilitas,Jenis,Lokasi,Luas (m2),Kapasitas (Orang),Kondisi,Penanggung Jawab\n";
+        data.forEach((item, index) => {
+          csvContent += [index + 1, `"${item.kode}"`, `"${item.nama}"`, `"${item.jenis}"`, `"${item.lokasi}"`, item.luas, item.kapasitas, `"${item.kondisi}"`, `"${item.penanggungJawab}"`].join(",") + "\n";
+        });
+      } else if (currentTab === "kategori") {
+        csvContent += "No,Kode Kategori,Nama Kategori,Tipe Aset,Deskripsi,Total Item,Status\n";
+        data.forEach((item, index) => {
+          csvContent += [index + 1, `"${item.kode}"`, `"${item.nama}"`, `"${item.tipeAset}"`, `"${item.deskripsi}"`, item.totalItem, `"${item.status}"`].join(",") + "\n";
+        });
+      } else if (currentTab === "lokasi") {
+        csvContent += "No,Kode Lokasi,Nama Ruangan,Gedung,Lantai,Penanggung Jawab,Total Aset\n";
+        data.forEach((item, index) => {
+          csvContent += [index + 1, `"${item.kode}"`, `"${item.nama}"`, `"${item.gedung}"`, `"${item.lantai}"`, `"${item.penanggungJawab}"`, item.totalAset].join(",") + "\n";
+        });
+      }
+
+      const encodedUri = encodeURI(csvContent);
+      const link = document.createElement("a");
+      link.setAttribute("href", encodedUri);
+      link.setAttribute("download", `${cfg.exportPrefix}_${new Date().toISOString().slice(0, 10)}.csv`);
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      showToast(`${cfg.title} berhasil diekspor ke CSV!`, "success");
+    }
+
+    // Event listeners on search and filters
+    document.getElementById("tableSearchInput")?.addEventListener("input", () => {
+      currentPage = 1;
+      renderTable();
+    });
+
+    document.getElementById("filterPrimary")?.addEventListener("change", () => {
+      currentPage = 1;
+      renderTable();
+    });
+
+    document.getElementById("filterSecondary")?.addEventListener("change", () => {
+      currentPage = 1;
+      renderTable();
+    });
+
+    // Pagination controls
+    document.getElementById("prevPageBtn")?.addEventListener("click", () => {
+      if (currentPage > 1) {
+        currentPage--;
+        renderTable();
+      }
+    });
+
+    document.getElementById("nextPageBtn")?.addEventListener("click", () => {
+      currentPage++;
+      renderTable();
+    });
+
+    // Handle browser back/forward buttons
+    window.addEventListener("popstate", (e) => {
+      const tab = e.state?.tab || new URLSearchParams(window.location.search).get("tab") || "sarana";
+      switchMasterTab(tab, false);
+    });
+
+    // Initialize on DOMContentLoaded
+    document.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(window.location.search);
+      const initialTab = params.get("tab") || "sarana";
+      switchMasterTab(initialTab, false);
+
+      const viewId = params.get("view");
+      if (viewId) {
+        viewMasterDetail(viewId);
+      }
+    });
+  </script>
+</body>
+</html>
+
